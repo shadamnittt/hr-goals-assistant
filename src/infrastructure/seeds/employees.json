@@ -1,0 +1,77 @@
+{
+  "departments": [
+    {"department_id": "dept-001", "name": "IT", "head_position": "Технический директор (CTO)"},
+    {"department_id": "dept-002", "name": "HR", "head_position": "Директор по персоналу (CHRO)"},
+    {"department_id": "dept-003", "name": "Finance", "head_position": "Финансовый директор (CFO)"},
+    {"department_id": "dept-004", "name": "Marketing", "head_position": "Директор по маркетингу (CMO)"},
+    {"department_id": "dept-005", "name": "Sales", "head_position": "Директор по продажам (VP Sales)"}
+  ],
+  "positions": [
+    "Бэкенд-разработчик",
+    "Старший бэкенд-разработчик",
+    "Ведущий инженер",
+    "Руководитель инженерной команды",
+    "DevOps-инженер",
+    "QA-инженер",
+    "Data-инженер",
+    "HR бизнес-партнёр",
+    "Рекрутер",
+    "HR-менеджер",
+    "Финансовый аналитик",
+    "Финансовый менеджер",
+    "Маркетинговый специалист",
+    "Менеджер по работе с клиентами (Account Executive)",
+    "Продуктовый менеджер"
+  ],
+  "employees": [
+    {
+      "employee_id": "emp-001",
+      "full_name": "Алекс Джонсон",
+      "position": "Бэкенд-разработчик",
+      "department": "IT",
+      "manager_id": "emp-003"
+    },
+    {
+      "employee_id": "emp-002",
+      "full_name": "Мария Чен",
+      "position": "Старший бэкенд-разработчик",
+      "department": "IT",
+      "manager_id": "emp-003"
+    },
+    {
+      "employee_id": "emp-003",
+      "full_name": "Дэвид Парк",
+      "position": "Руководитель инженерной команды",
+      "department": "IT",
+      "manager_id": null
+    },
+    {
+      "employee_id": "emp-004",
+      "full_name": "Сара Уильямс",
+      "position": "HR бизнес-партнёр",
+      "department": "HR",
+      "manager_id": "emp-005"
+    },
+    {
+      "employee_id": "emp-005",
+      "full_name": "Джеймс Томпсон",
+      "position": "HR-менеджер",
+      "department": "HR",
+      "manager_id": null
+    },
+    {
+      "employee_id": "emp-006",
+      "full_name": "Елена Васкес",
+      "position": "Финансовый аналитик",
+      "department": "Finance",
+      "manager_id": "emp-007"
+    },
+    {
+      "employee_id": "emp-007",
+      "full_name": "Роберт Ким",
+      "position": "Финансовый менеджер",
+      "department": "Finance",
+      "manager_id": null
+    }
+  ]
+}
